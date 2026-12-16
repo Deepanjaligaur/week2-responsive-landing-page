@@ -1,3 +1,8 @@
+<<<<<<< HEAD
+=======
+# week2-responsive-landing-page
+responsive landing page 
+>>>>>>> ebd0e0412337451a64fa2b3ea4d39c086df0b080
 
 # NovaAI - Responsive Landing Page
 
